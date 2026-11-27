@@ -1,0 +1,14 @@
+@page "{id:int}"
+@model AppProductos.Pages.Productos.DeleteModel
+@{
+    ViewData["Title"] = "Eliminar producto";
+}
+
+<h2>Eliminar producto</h2>
+
+<p id="textoConfirmacion">¿Seguro que deseas eliminar el producto <strong>@Model.Producto.Nombre</strong>?</p>
+
+<form method="post">
+    <button id="btnConfirmarEliminar" type="submit" class="btn btn-danger">Sí, eliminar</button>
+    <a id="btnCancelar" asp-page="Index" class="btn btn-secondary">Cancelar</a>
+</form>

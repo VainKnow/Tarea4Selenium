@@ -1,0 +1,21 @@
+@page
+@model AppProductos.Pages.LoginModel
+@{
+    ViewData["Title"] = "Iniciar sesión";
+}
+
+<h2>Iniciar sesión</h2>
+
+<form method="post">
+    <div class="mb-3">
+        <label for="Usuario">Usuario</label>
+        <input id="Usuario" name="Usuario" class="form-control" />
+    </div>
+    <div class="mb-3">
+        <label for="Clave">Contraseña</label>
+        <input id="Clave" name="Clave" type="password" class="form-control" />
+    </div>
+    <button id="btnLogin" type="submit" class="btn btn-primary">Entrar</button>
+</form>
+
+<p id="mensaje" class="text-danger">@Model.Mensaje</p>
